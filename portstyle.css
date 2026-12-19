@@ -1,0 +1,204 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #111827;
+    padding: 20px 8%;
+}
+
+.logo {
+    color: white;
+    display: inline-block;
+    font-size: 28px;
+}
+
+.nav-links {
+    display: inline-block;
+    margin-left: 550px;
+}
+
+.nav-links li {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* Home */
+.home {
+    background-color: #f1f5f9;
+    padding: 100px 8%;
+    min-height: 500px;
+}
+
+.home-content {
+    display: inline-block;
+    width: 55%;
+    vertical-align: middle;
+}
+
+.home-content h1 {
+    font-size: 40px;
+    color: #111827;
+    margin-bottom: 15px;
+}
+
+.home-content h2 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.home-content p {
+    color: #475569;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    margin-right: 10px;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #111827;
+}
+
+.home-image {
+    position: relative;
+    left: 350px;
+    bottom: 50px;
+    display: inline-block;
+    width: 35%;
+    margin-left: 5%;
+    vertical-align: middle;
+}
+
+.home-image img {
+
+    width: 50%;
+    height: 50%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* About */
+.about {
+    padding: 80px 15%;
+    text-align: center;
+}
+
+.about h1,
+.skills h1,
+.contact h1 {
+    font-size: 32px;
+    color: #111827;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: #475569;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Skills */
+.skills {
+    background-color: #f1f5f9;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.skill-card {
+    display: inline-block;
+    width: 28%;
+    background-color: white;
+    padding: 30px 15px;
+    margin: 15px;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.skill-card:hover {
+    display: inline-block;
+    width: 28%;
+    background-color: rgb(240, 83, 83);
+    padding: 30px 15px;
+    margin: 15px;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.skill-card h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: #475569;
+}
+
+/* Contact */
+.contact {
+    padding: 80px 15%;
+    text-align: center;
+}
+
+.contact form {
+    width: 70%;
+    margin: auto;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.contact button {
+    background-color: #2563eb;
+    color: white;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #111827;
+}
+
+/* Footer */
+footer {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
